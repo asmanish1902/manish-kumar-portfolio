@@ -104,8 +104,8 @@ I enjoy solving real-world problems, optimizing application performance, and bui
 # 📫 Contact Me
 
 * GitHub: [https://github.com/asmanish1902](https://github.com/asmanish1902)
-* LinkedIn: Add Your LinkedIn URL
-* Email: Add Your Email
+* LinkedIn: [https://linkedin.com/in/manish-kumar-1b46b0157](https://linkedin.com/in/manish-kumar-1b46b0157)
+* Email: [asmanishsingh87@gmail.com](asmanishsingh87@gmail.com)
 
 ---
 
