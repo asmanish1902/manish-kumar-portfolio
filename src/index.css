@@ -5,6 +5,39 @@
     font-family: Saira, sans-serif;
 }
 
+/* Thin Purple Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #8B5CF6;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #7C3AED;
+}
+
+/* Firefox */
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #8B5CF6 #1a1a1a;
+}
+
+
+.active {
+    color: #8B5CF6 !important;
+}
+
+.active span:last-child {
+    width: 100%;
+}
+
 
 @theme {
     --color-dark-100: #1a1a1a;
@@ -103,13 +136,5 @@
         text-shadow:
             0 0 10px rgba(168, 85, 247, 0.8),
             0 0 20px rgba(168, 85, 247, 0.6);
-    }
-}
-
-/* Responsive improvement */
-@media (max-width: 768px) {
-    .typewriter {
-        font-size: 0.95rem;
-        border-right-width: 2px;
     }
 }

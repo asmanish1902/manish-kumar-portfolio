@@ -1,4 +1,4 @@
-import { FaLightbulb, FaPaintBrush, FaCode, FaReact, FaServer, FaMobileAlt, FaTools, FaNodeJs, FaStripe, FaVuejs, FaFire, FaDatabase, FaCloud, FaRobot } from 'react-icons/fa';
+import { FaLightbulb, FaPaintBrush, FaCode, FaReact, FaServer, FaMobileAlt, FaTools, FaNodeJs, FaStripe, FaVuejs, FaFire, FaDatabase, FaCloud, FaRobot, FaRocket } from 'react-icons/fa';
 
 import profileImg from '../assets/profile.avif';
 import projectImg1 from '../assets/project1.avif';
@@ -10,30 +10,36 @@ import projectImg6 from '../assets/project6.avif';
 
 
 export const assets = {
-    profileImg,
+  profileImg,
 }
 
 
 export const aboutInfo = [
-    {
-      icon: FaLightbulb,
-      title: 'Innovative',
-      description: 'I love creating unique solutions to complex problems with cutting-edge technologies.',
-      color: 'text-purple'
-    },
-    {
-      icon: FaPaintBrush,
-      title: 'Design Oriented',
-      description: 'Beautiful design and user experience are at the heart of everything I create.',
-      color: 'text-pink'
-    },
-    {
-      icon: FaCode,
-      title: 'Clean Code',
-      description: 'I write maintainable, efficient code following best practices and modern patterns.',
-      color: 'text-blue'
-    }
-  ];
+  {
+    icon: FaLightbulb,
+    title: 'Scalable Solutions',
+    description: 'I build scalable and efficient backend systems for modern web applications.',
+    color: 'text-purple'
+  },
+  {
+    icon: FaPaintBrush,
+    title: 'Backend Architecture',
+    description: 'I create secure, optimized, and maintainable server-side solutions and APIs.',
+    color: 'text-pink'
+  },
+  {
+    icon: FaCode,
+    title: 'Clean Code',
+    description: 'I write clean, reusable, and performance-oriented code following best practices.',
+    color: 'text-blue'
+  },
+  {
+    icon: FaRocket,
+    title: 'Performance Optimization',
+    description: 'I optimize application performance, database queries, and API response times.',
+    color: 'text-blue'
+  }
+];
 
 
 
@@ -84,7 +90,7 @@ export const projects = [
     description: "A full-featured online store with shopping cart, user authentication, and payment processing.",
     image: projectImg1,
     tech: ["React", "Node.js", "MongoDB", "Stripe"],
-    icons: [FaReact, FaNodeJs, FaDatabase , FaStripe],
+    icons: [FaReact, FaNodeJs, FaDatabase, FaStripe],
     demo: "#",
     code: "#",
   },
@@ -93,7 +99,7 @@ export const projects = [
     description: "A productivity application with drag-and-drop functionality and real-time updates.",
     image: projectImg2,
     tech: ["Vue.js", "Firebase", "Tailwind CSS", "WebSockets"],
-    icons: [FaVuejs, FaFire, FaCloud , FaDatabase],
+    icons: [FaVuejs, FaFire, FaCloud, FaDatabase],
     demo: "#",
     code: "#",
   },
@@ -120,7 +126,7 @@ export const projects = [
     description: "A real-time chat application with group messaging, emojis, and file sharing.",
     image: projectImg5,
     tech: ["Socket.IO", "React", "Node.js", "MongoDB"],
-    icons: [FaReact, FaNodeJs, FaDatabase ],
+    icons: [FaReact, FaNodeJs, FaDatabase],
     demo: "#",
     code: "#",
   },
